@@ -1,0 +1,58 @@
+{
+  "analog-24-answer": {
+    "count": 7,
+    "digest": "dfce51321011cccbc8954d14351d1d7020b8139c2a6b050598067a8a4e7617a7"
+  },
+  "analog-24-paper": {
+    "count": 2,
+    "digest": "e4284bbb567f41e4c049b1f309c1a20c14ed514912cc6e6261930c318e2230fe"
+  },
+  "calculus-21-answer": {
+    "count": 4,
+    "digest": "f2d0ed98b0af33eee52b28a280c8175238e8a75836d08a6ad0350196b84d6352"
+  },
+  "calculus-21-paper": {
+    "count": 5,
+    "digest": "61ed6957d864c2de51cad18c9e8a2da77449a353192631b3e4752dc76b8d17aa"
+  },
+  "discrete-23-answer": {
+    "count": 6,
+    "digest": "c90b77538437f2a529322ed7ee53ec221bd2bb1e87a298e37746d1ae479aad0b"
+  },
+  "discrete-23-paper": {
+    "count": 2,
+    "digest": "7e73c06fd8156288e949a8943bd912d81dcac837ba101b7f32eb15c9588648d1"
+  },
+  "dsp-23-answer": {
+    "count": 11,
+    "digest": "47568cc248fbac3af13d3d0ec277083c9cbfbcbd89013970d9aa640c85d3dfb6"
+  },
+  "dsp-23-paper": {
+    "count": 2,
+    "digest": "ab4214a61888537804399472267feaa8454820c88a6e19a27ffaf31036d6f121"
+  },
+  "dsp-24-answer": {
+    "count": 9,
+    "digest": "5c607967e650890c4ce78bc911eb4a1a32e55b641b8c202af0278ce71e82b5d4"
+  },
+  "dsp-24-paper": {
+    "count": 2,
+    "digest": "fd5805c61c297ab69bf2e758501b57e949eb3df979a690e54109c98c9003679b"
+  },
+  "dsp-25-answer": {
+    "count": 9,
+    "digest": "3cb98f396d705bc36419c655b9066a01d602c06a2b718f724e2cba2acbd6a930"
+  },
+  "dsp-25-paper": {
+    "count": 2,
+    "digest": "aa8999e684fe7e548544a0b382ccbcb6d4e7ecbc7978cbbf02501151997e807e"
+  },
+  "physics-21-answer": {
+    "count": 5,
+    "digest": "3d144f12c89cfaf2700804390777ef485ce5187139bcf5f11e13dbc3ad701be3"
+  },
+  "physics-21-paper": {
+    "count": 4,
+    "digest": "02773379d177c9a3157699259462e6619c4c885c4dd7efebf599182505ab6129"
+  }
+}
