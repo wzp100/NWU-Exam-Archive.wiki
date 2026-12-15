@@ -3,7 +3,7 @@
 
 [进入在线试卷库](https://wzp100.github.io/NWU-Exam-Archive/) · [我要投稿](https://github.com/wzp100/NWU-Exam-Archive/issues/new/choose) · [贡献指南](https://github.com/wzp100/NWU-Exam-Archive/wiki/Contributing) · [仓库目录](https://github.com/wzp100/NWU-Exam-Archive)
 
-我们把可公开的西北大学往年试卷整理成可检索、可打印的 LaTeX 文档，方便同学独立练习、核对思路，也让后来者能够校正题图和推导。目前收录 **5 门课程、7 套试卷、7 份参考答案**。这是非官方学习项目，参考答案可能有误。
+我们把可公开的西北大学往年试卷整理成可检索、可打印的 LaTeX 文档，方便同学独立练习、核对思路，也让后来者能够校正题图和推导。目前收录 **14 门课程、26 套试卷、26 份参考答案**。这是非官方学习项目，参考答案可能有误。
 
 ## 如何使用
 
